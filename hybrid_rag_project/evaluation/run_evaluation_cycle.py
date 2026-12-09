@@ -12,7 +12,7 @@ from src.rl_logger import update_reward, get_engine
 
 load_dotenv()
 
-TEST_JSON_PATH = "../data/holdout_test_set.json"
+TEST_JSON_PATH = "data/iso_test_set.json"
 
 def run_evaluation(phase_name="Baseline"):
     print(f"\n{'='*50}\n🚀 AVVIO VALUTAZIONE: FASE {phase_name.upper()}\n{'='*50}")
@@ -139,6 +139,12 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser()
     parser.add_argument("--phase", type=str, default="Baseline", help="Nome della fase (es. Baseline, SFT, RL)")
+    # INIZIO MODIFICA
+    parser.add_argument("--force_route", type=str, choices=["vector", "graph", "sql", "no_retrieval", "multi"], default=None, help="Forza l'esecuzione di un singolo ramo")
     args = parser.parse_args()
+    
+    if args.force_route:
+        os.environ["FORCE_ROUTE"] = args.force_route
+    # FINE MODIFICA
     
     run_evaluation(phase_name=args.phase)

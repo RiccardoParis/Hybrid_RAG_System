@@ -4,8 +4,8 @@ import sqlite3
 import pandas as pd
 from sqlalchemy import create_engine, text
 
-SPIDER_DEV_JSON_PATH = "../data/spider/dev.json"
-SPIDER_SQLITE_DIR = "../data/spider/database" 
+SPIDER_DEV_JSON_PATH = "data/spider/dev.json"
+SPIDER_SQLITE_DIR = "data/spider/database" 
 SPIDER_DB_URI = "postgresql://postgres:Password@127.0.0.1:5433/spider_eval"
 
 def migrate_20_dbs():
