@@ -1,0 +1,350 @@
+[
+    {
+        "Query_ID": 1,
+        "Query": "What was the plot of A Mighty Wind (2003) directed by Christopher Guest, and how did its $6 million budget compare to its box office performance?",
+        "Expected_Route": "multi",
+        "gold_answer": "6000000,18750246"
+    },
+    {
+        "Query_ID": 2,
+        "Query": "Determine how much more revenue Captain America: Civil War made compared to the next highest grossing movie.",
+        "Expected_Route": "sql",
+        "gold_answer": "-1634660592"
+    },
+    {
+        "Query_ID": 3,
+        "Query": "What is the total number of actors listed across all movies in the dataset?",
+        "Expected_Route": "sql",
+        "gold_answer": "5474"
+    },
+    {
+        "Query_ID": 7,
+        "Query": "Compare the box office performance of It's a Wonderful Life (1946) and The Deer Hunter (1978) in terms of their respective budgets and revenues, and identify their directors.",
+        "Expected_Route": "multi",
+        "gold_answer": "The Deer Hunter,15000000,50000000,It's a Wonderful Life,3180000,9644124"
+    },
+    {
+        "Query_ID": 9,
+        "Query": "List the titles of movies where the revenue was less than twice the budget.",
+        "Expected_Route": "sql",
+        "gold_answer": "John Carter, Superman Returns, The Lone Ranger, The Chronicles of Narnia: Prince Caspian, Robin Hood, Battleship, Green Lantern, Terminator Salvation, Jack the Giant Slayer, The Good Dinosaur, Star Trek Beyond, Rush Hour 3, A Christmas Carol, Jupiter Ascending, The Legend of Tarzan"
+    },
+    {
+        "Query_ID": 11,
+        "Query": "Who were the lead actors in the movie directed by Burr Steers involving zombies?",
+        "Expected_Route": "graph",
+        "gold_answer": "Douglas Booth, Bella Heathcote, Jack Huston, Sam Riley, Lily James"
+    },
+    {
+        "Query_ID": 13,
+        "Query": "Jonathan Hensleigh directed The Punisher (2004) - what was the movie's budget and its theatrical revenue?",
+        "Expected_Route": "multi",
+        "gold_answer": "33000000,54700105"
+    },
+    {
+        "Query_ID": 14,
+        "Query": "Identify the director of the film featuring David Belle and Cyril Raffaelli set in Paris.",
+        "Expected_Route": "graph",
+        "gold_answer": "Pierre Morel"
+    },
+    {
+        "Query_ID": 16,
+        "Query": "Which actor played alongside Gregory Peck in the 1976 horror film The Omen?",
+        "Expected_Route": "graph",
+        "gold_answer": "Harvey Stephens, Billie Whitelaw, David Warner, Lee Remick"
+    },
+    {
+        "Query_ID": 18,
+        "Query": "Which movie had the highest budget among those released between 2005 and 2011?",
+        "Expected_Route": "sql",
+        "gold_answer": "Pirates of the Caribbean: On Stranger Tides, 380000000"
+    },
+    {
+        "Query_ID": 20,
+        "Query": "Who directed What's Your Number? (2011) and what was the difference between its budget and box office revenue?",
+        "Expected_Route": "multi",
+        "gold_answer": "20000000,30426096,10426096"
+    },
+    {
+        "Query_ID": 21,
+        "Query": "Which actor starred in both K-PAX (2001) and The Punisher (2004), and what combined budget was allocated to these two films?",
+        "Expected_Route": "multi",
+        "gold_answer": "81000000"
+    },
+    {
+        "Query_ID": 22,
+        "Query": "In which movie did Michael Ealy and Regina Hall appear together?",
+        "Expected_Route": "graph",
+        "gold_answer": "Think Like a Man, About Last Night, Think Like a Man Too"
+    },
+    {
+        "Query_ID": 24,
+        "Query": "Who directed the film starring Lily James and Sam Riley based on a zombie outbreak?",
+        "Expected_Route": "graph",
+        "gold_answer": "Burr Steers"
+    },
+    {
+        "Query_ID": 26,
+        "Query": "Cameron Crowe's Aloha (2015) had what budget allocation and how much did it make at the box office?",
+        "Expected_Route": "multi",
+        "gold_answer": "37000000, 26250020"
+    },
+    {
+        "Query_ID": 28,
+        "Query": "Which actors worked with director Vicky Jenson in the movie Post Grad?",
+        "Expected_Route": "graph",
+        "gold_answer": "Carol Burnett, Jane Lynch, Rodrigo Santoro, Zach Gilford, Alexis Bledel"
+    },
+    {
+        "Query_ID": 29,
+        "Query": "Identify the movie with the lowest budget that still managed to earn over $50 million.",
+        "Expected_Route": "sql",
+        "gold_answer": "Halloween, 1978, 300000"
+    },
+    {
+        "Query_ID": 30,
+        "Query": "Which actors appeared in movies directed by Mike Newell alongside Johnny Depp?",
+        "Expected_Route": "graph",
+        "gold_answer": "James Russo, Bruno Kirby, Michael Madsen, Al Pacino"
+    },
+    {
+        "Query_ID": 32,
+        "Query": "Compute the total budget spent on movies featuring Chris Evans as an actor.",
+        "Expected_Route": "sql",
+        "gold_answer": "1499200000"
+    },
+    {
+        "Query_ID": 33,
+        "Query": "Sling Blade (1996) written and directed by Billy Bob Thornton had a modest budget - what were its exact budget and revenue numbers?",
+        "Expected_Route": "multi",
+        "gold_answer": "1000000, 24475416"
+    },
+    {
+        "Query_ID": 34,
+        "Query": "Find all actors who have worked with both Johnny Depp and Al Pacino in the same film.",
+        "Expected_Route": "graph",
+        "gold_answer": "James Russo, Bruno Kirby, Michael Madsen"
+    },
+    {
+        "Query_ID": 36,
+        "Query": "Calculate the average revenue of all movies directed by Matthew Vaughn.",
+        "Expected_Route": "sql",
+        "gold_answer": "149305816.75000000"
+    },
+    {
+        "Query_ID": 39,
+        "Query": "Identify all movies directed by Frank Darabont that feature Michael Clarke Duncan.",
+        "Expected_Route": "graph",
+        "gold_answer": "The Green Mile"
+    },
+    {
+        "Query_ID": 41,
+        "Query": "The Robe (1953) and Aloha (2015) represent different eras - what are their respective budgets and which earned more revenue?",
+        "Expected_Route": "multi",
+        "gold_answer": "Aloha, 37000000, 26250020, The Robe, 4100000, 36000000"
+    },
+    {
+        "Query_ID": 42,
+        "Query": "List all the movies where Matthew McConaughey and Marisa Tomei appeared together.",
+        "Expected_Route": "graph",
+        "gold_answer": "The Lincoln Lawyer"
+    },
+    {
+        "Query_ID": 43,
+        "Query": "Name the co-stars of Will Ferrell in the movie Elf.",
+        "Expected_Route": "graph",
+        "gold_answer": "Daniel Tay, Mary Steenburgen, Zooey Deschanel, James Caan"
+    },
+    {
+        "Query_ID": 44,
+        "Query": "Calculate the average revenue of movies with budgets exceeding $100 million.",
+        "Expected_Route": "sql",
+        "gold_answer": "486097100.91366906"
+    },
+    {
+        "Query_ID": 46,
+        "Query": "Find the difference in revenue between the highest and lowest grossing movies in the dataset.",
+        "Expected_Route": "sql",
+        "gold_answer": "2787965082"
+    },
+    {
+        "Query_ID": 48,
+        "Query": "How much did The 33 (2015) earn in revenue compared to its $25 million budget, and who directed this film about trapped miners?",
+        "Expected_Route": "multi",
+        "gold_answer": "25000000, 24902723"
+    },
+    {
+        "Query_ID": 49,
+        "Query": "Between The Way Way Back (2013) and What's Your Number? (2011), which film had higher revenue and what was the budget difference between them?",
+        "Expected_Route": "multi",
+        "gold_answer": "What's Your Number?, 20000000, 30426096, The Way Way Back, 4600000, 23198652"
+    },
+    {
+        "Query_ID": 51,
+        "Query": "What was the budget for K-PAX (2001) directed by Iain Softley, and how much revenue did it generate?",
+        "Expected_Route": "multi",
+        "gold_answer": "48000000, 50315140"
+    },
+    {
+        "Query_ID": 52,
+        "Query": "Determine the average budget of movies featuring Wesley Snipes as an actor.",
+        "Expected_Route": "sql",
+        "gold_answer": "40666666.666666666667"
+    },
+    {
+        "Query_ID": 55,
+        "Query": "How many movies in the dataset have a budget greater than $30 million?",
+        "Expected_Route": "sql",
+        "gold_answer": "1385"
+    },
+    {
+        "Query_ID": 58,
+        "Query": "What is the total revenue generated by all movies directed by Kenneth Branagh?",
+        "Expected_Route": "sql",
+        "gold_answer": "1627810289"
+    },
+    {
+        "Query_ID": 60,
+        "Query": "Clint Eastwood directed Blood Work (2002), which had a budget of $50 million - what was its total box office revenue?",
+        "Expected_Route": "multi",
+        "gold_answer": "50000000, 26199517"
+    },
+    {
+        "Query_ID": 63,
+        "Query": "List all the movies where Shah Rukh Khan appeared alongside Rani Mukerji.",
+        "Expected_Route": "graph",
+        "gold_answer": "Veer-Zaara, Kabhi Alvida Naa Kehna"
+    },
+    {
+        "Query_ID": 65,
+        "Query": "Renny Harlin's The Covenant (2006) reportedly had a $20 million budget - what were its total earnings and profit margin?",
+        "Expected_Route": "multi",
+        "gold_answer": "20000000, 37597471, 17597471"
+    },
+    {
+        "Query_ID": 66,
+        "Query": "Blindness (2008) starring Julianne Moore was directed by Fernando Meirelles - what were the film's production budget and revenue figures?",
+        "Expected_Route": "multi",
+        "gold_answer": "25000000, 19844979"
+    },
+    {
+        "Query_ID": 68,
+        "Query": "Which film had a higher budget - Blood Work (2002) directed by Clint Eastwood or Blindness (2008) directed by Fernando Meirelles - and what were their respective revenues?",
+        "Expected_Route": "multi",
+        "gold_answer": "Blood Work, 50000000, 26199517, Blindness, 25000000, 19844979"
+    },
+    {
+        "Query_ID": 69,
+        "Query": "Which actors worked with director Alex Garland in the movie Ex Machina?",
+        "Expected_Route": "graph",
+        "gold_answer": "Corey Johnson, Sonoya Mizuno, Oscar Isaac, Alicia Vikander, Domhnall Gleeson"
+    },
+    {
+        "Query_ID": 70,
+        "Query": "Find all actors who have worked with director Karan Johar.",
+        "Expected_Route": "graph",
+        "gold_answer": "Amitabh Bachchan, Abhishek Bachchan, Preity Zinta, Rani Mukerji, Shah Rukh Khan, Tanay Chheda, Zarina Wahab, Jimmy Shergill, Kajol"
+    },
+    {
+        "Query_ID": 72,
+        "Query": "Find the director of The Lincoln Lawyer and identify other actors who have worked with this director.",
+        "Expected_Route": "graph",
+        "gold_answer": "Brad Furman, David Costabile, Anthony Mackie, Justin Timberlake, Gemma Arterton, Ben Affleck, Josh Lucas, William H. Macy, Ryan Phillippe, Marisa Tomei, Matthew McConaughey, Benjamin Bratt, Daniel Mays, John Leguizamo, Diane Kruger, Bryan Cranston"
+    },
+    {
+        "Query_ID": 73,
+        "Query": "List all films where Columbus Short and Laurence Fishburne worked together.",
+        "Expected_Route": "graph",
+        "gold_answer": "Armored"
+    },
+    {
+        "Query_ID": 75,
+        "Query": "List all films where Scarlett Johansson acted with Samuel L. Jackson.",
+        "Expected_Route": "graph",
+        "gold_answer": "The Spirit, Captain America: The Winter Soldier"
+    },
+    {
+        "Query_ID": 76,
+        "Query": "The Deer Hunter (1978) directed by Michael Cimino had what budget-to-revenue ratio, given its $15 million budget and $50 million earnings?",
+        "Expected_Route": "multi",
+        "gold_answer": "15000000, 50000000, 0.3"
+    },
+    {
+        "Query_ID": 78,
+        "Query": "Compute the sum of budgets for all movies that earned more than $50 million in revenue.",
+        "Expected_Route": "sql",
+        "gold_answer": "103518706068"
+    },
+    {
+        "Query_ID": 80,
+        "Query": "Who directed the movie The Green Mile and what other films has this director worked on with actor Tom Hanks?",
+        "Expected_Route": "graph",
+        "gold_answer": "Frank Darabont, The Green Mile"
+    },
+    {
+        "Query_ID": 81,
+        "Query": "What percentage of movies in the dataset had revenues above $200 million?",
+        "Expected_Route": "sql",
+        "gold_answer": "18.6333333333333333"
+    },
+    {
+        "Query_ID": 83,
+        "Query": "What is the total revenue generated by movies released in 1998?",
+        "Expected_Route": "sql",
+        "gold_answer": "8204026040"
+    },
+    {
+        "Query_ID": 84,
+        "Query": "The Way Way Back (2013) was directed by Nat Faxon - what were the film's production budget and total earnings?",
+        "Expected_Route": "multi",
+        "gold_answer": "4600000, 23198652"
+    },
+    {
+        "Query_ID": 86,
+        "Query": "What was the budget for It's a Wonderful Life (1946) directed by Frank Capra, and how much revenue did it generate?",
+        "Expected_Route": "multi",
+        "gold_answer": "3180000, 9644124"
+    },
+    {
+        "Query_ID": 87,
+        "Query": "Which movie had the highest budget among those released in 2009?",
+        "Expected_Route": "sql",
+        "gold_answer": "Harry Potter and the Half-Blood Prince, 250000000"
+    },
+    {
+        "Query_ID": 91,
+        "Query": "Describe the plot involving a heart transplant survivor hunting a serial killer in Blood Work (2002), and specify its budget and revenue figures under director Clint Eastwood.",
+        "Expected_Route": "multi",
+        "gold_answer": "50000000, 26199517"
+    },
+    {
+        "Query_ID": 92,
+        "Query": "How many movies in the dataset were directed by Anthony Russo?",
+        "Expected_Route": "sql",
+        "gold_answer": "3"
+    },
+    {
+        "Query_ID": 93,
+        "Query": "Henry Koster directed The Robe (1953) - can you tell me both its filming budget and worldwide revenue?",
+        "Expected_Route": "multi",
+        "gold_answer": "4100000, 36000000"
+    },
+    {
+        "Query_ID": 94,
+        "Query": "Name the co-stars of Chris Evans in Captain America: The Winter Soldier.",
+        "Expected_Route": "graph",
+        "gold_answer": "Sebastian Stan, Robert Redford, Scarlett Johansson, Samuel L. Jackson"
+    },
+    {
+        "Query_ID": 95,
+        "Query": "Identify the movie with the smallest budget and provide its title and release year.",
+        "Expected_Route": "sql",
+        "gold_answer": "A Farewell to Arms, 1932, 4"
+    },
+    {
+        "Query_ID": 98,
+        "Query": "Which director worked with Nicolas Cage in The Bad Lieutenant: Port of Call - New Orleans?",
+        "Expected_Route": "graph",
+        "gold_answer": "Werner Herzog"
+    }
+]

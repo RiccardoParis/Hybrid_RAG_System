@@ -1,0 +1,402 @@
+[
+    {
+        "query": "What was the plot of A Mighty Wind (2003) directed by Christopher Guest, and how did its $6 million budget compare to its box office performance?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Determine how much more revenue Captain America: Civil War made compared to the next highest grossing movie.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What is the total number of actors listed across all movies in the dataset?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What movie tells the story of a teenager in 1980s Harlem dealing with abuse and poverty while pursuing education and a better life?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "How do actors prepare for dramatic roles?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Name the romantic comedy that follows a man and woman as they encounter multiple weddings before finding love.",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Compare the box office performance of It's a Wonderful Life (1946) and The Deer Hunter (1978) in terms of their respective budgets and revenues, and identify their directors.",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Which movie explores the friendship between two girls in 19th century China who create a secret communication system to navigate societal restrictions?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "List the titles of movies where the revenue was less than twice the budget.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Which drama centers on a professional whose job involves delivering layoff notices and examines themes of isolation and human connection?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Who were the lead actors in the movie directed by Burr Steers involving zombies?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Good morning! What's new in cinema this year?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Jonathan Hensleigh directed The Punisher (2004) - what was the movie's budget and its theatrical revenue?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Identify the director of the film featuring David Belle and Cyril Raffaelli set in Paris.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Can you describe the difference between a sequel and a prequel?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Which actor played alongside Gregory Peck in the 1976 horror film The Omen?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "What defines an action-adventure film?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Which movie had the highest budget among those released between 2005 and 2011?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Hello! Can you explain what film noir is?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Who directed What's Your Number? (2011) and what was the difference between its budget and box office revenue?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Which actor starred in both K-PAX (2001) and The Punisher (2004), and what combined budget was allocated to these two films?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "In which movie did Michael Ealy and Regina Hall appear together?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Tell me about a coming-of-age story centered around a rebellious teen sent to a strict boarding school.",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Who directed the film starring Lily James and Sam Riley based on a zombie outbreak?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "What animated film features a rodent who pursues culinary excellence in a Parisian kitchen?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Cameron Crowe's Aloha (2015) had what budget allocation and how much did it make at the box office?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "What movie portrays a young African American woman's struggle with abuse, pregnancy, and her journey toward self-worth in an urban setting?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Which actors worked with director Vicky Jenson in the movie Post Grad?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Identify the movie with the lowest budget that still managed to earn over $50 million.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Which actors appeared in movies directed by Mike Newell alongside Johnny Depp?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Can you explain what a plot twist is in cinema?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Compute the total budget spent on movies featuring Chris Evans as an actor.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Sling Blade (1996) written and directed by Billy Bob Thornton had a modest budget - what were its exact budget and revenue numbers?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Find all actors who have worked with both Johnny Depp and Al Pacino in the same film.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "What are the key elements of a successful comedy film?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Calculate the average revenue of all movies directed by Matthew Vaughn.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Good morning! Can you discuss the importance of cinematography?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "What makes a good thriller film?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Identify all movies directed by Frank Darabont that feature Michael Clarke Duncan.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "What are the key elements of a successful Broadway musical?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "The Robe (1953) and Aloha (2015) represent different eras - what are their respective budgets and which earned more revenue?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "List all the movies where Matthew McConaughey and Marisa Tomei appeared together.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Name the co-stars of Will Ferrell in the movie Elf.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Calculate the average revenue of movies with budgets exceeding $100 million.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "How has special effects technology changed movie-making?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Find the difference in revenue between the highest and lowest grossing movies in the dataset.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Describe a movie where a small-time criminal tries to elevate his social status by pretending to be someone he's not.",
+        "expected_route": "vector"
+    },
+    {
+        "query": "How much did The 33 (2015) earn in revenue compared to its $25 million budget, and who directed this film about trapped miners?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Between The Way Way Back (2013) and What's Your Number? (2011), which film had higher revenue and what was the budget difference between them?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Describe a film where a homeless fruit seller in New York gets entangled with a gangster who wants to help her daughter.",
+        "expected_route": "vector"
+    },
+    {
+        "query": "What was the budget for K-PAX (2001) directed by Iain Softley, and how much revenue did it generate?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Determine the average budget of movies featuring Wesley Snipes as an actor.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What is the plot of a psychological drama involving two married couples who begin cheating with each other?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Hi, can you tell me about the history of cinema?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "How many movies in the dataset have a budget greater than $30 million?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Which film tells the tale of a young man's adventures while traveling on a luxurious gay-only vacation ship?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "What is the story of a bitter competition between two illusionists that leads to tragic outcomes?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "What is the total revenue generated by all movies directed by Kenneth Branagh?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What film involves a Nazi officer trying to steal priceless artwork from Paris during World War II?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Clint Eastwood directed Blood Work (2002), which had a budget of $50 million - what was its total box office revenue?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "How do directors use lighting to create mood in films?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "What's the difference between a comedy and a drama?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "List all the movies where Shah Rukh Khan appeared alongside Rani Mukerji.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Which film follows a corporate consultant who travels extensively for work and faces a career upheaval when a younger colleague challenges his lifestyle?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Renny Harlin's The Covenant (2006) reportedly had a $20 million budget - what were its total earnings and profit margin?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Blindness (2008) starring Julianne Moore was directed by Fernando Meirelles - what were the film's production budget and revenue figures?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Tell me about the history of Hollywood musicals.",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Which film had a higher budget - Blood Work (2002) directed by Clint Eastwood or Blindness (2008) directed by Fernando Meirelles - and what were their respective revenues?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Which actors worked with director Alex Garland in the movie Ex Machina?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Find all actors who have worked with director Karan Johar.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Hi, how are you doing today?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Find the director of The Lincoln Lawyer and identify other actors who have worked with this director.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "List all films where Columbus Short and Laurence Fishburne worked together.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Identify the movie about an artist's obsessive quest for perfection that destroys his relationships and life.",
+        "expected_route": "vector"
+    },
+    {
+        "query": "List all films where Scarlett Johansson acted with Samuel L. Jackson.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "The Deer Hunter (1978) directed by Michael Cimino had what budget-to-revenue ratio, given its $15 million budget and $50 million earnings?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Which film features a futuristic society where showing emotions is forbidden and a government enforcer becomes instrumental in sparking rebellion?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Compute the sum of budgets for all movies that earned more than $50 million in revenue.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What family film showcases a boy's bond with a gifted dog that demonstrates remarkable athletic abilities in basketball?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "Who directed the movie The Green Mile and what other films has this director worked on with actor Tom Hanks?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "What percentage of movies in the dataset had revenues above $200 million?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What dystopian film depicts a society where emotions are suppressed through medication and a protagonist who decides to rebel against this system?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "What is the total revenue generated by movies released in 1998?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "The Way Way Back (2013) was directed by Nat Faxon - what were the film's production budget and total earnings?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "What makes a good science fiction movie?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "What was the budget for It's a Wonderful Life (1946) directed by Frank Capra, and how much revenue did it generate?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Which movie had the highest budget among those released in 2009?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Which thriller involves a character who foresees a catastrophic accident and saves several people, only to find that death begins targeting them systematically?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "What is the main theme of the movie Groundhog Day?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "List the titles of movies where the revenue was less than twice the budget.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Describe the plot involving a heart transplant survivor hunting a serial killer in Blood Work (2002), and specify its budget and revenue figures under director Clint Eastwood.",
+        "expected_route": "multi"
+    },
+    {
+        "query": "How many movies in the dataset were directed by Anthony Russo?",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Henry Koster directed The Robe (1953) - can you tell me both its filming budget and worldwide revenue?",
+        "expected_route": "multi"
+    },
+    {
+        "query": "Name the co-stars of Chris Evans in Captain America: The Winter Soldier.",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Identify the movie with the smallest budget and provide its title and release year.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "What are some common themes explored in superhero movies?",
+        "expected_route": "no_retrieval"
+    },
+    {
+        "query": "Find the difference in revenue between the highest and lowest grossing movies in the dataset.",
+        "expected_route": "sql"
+    },
+    {
+        "query": "Which director worked with Nicolas Cage in The Bad Lieutenant: Port of Call - New Orleans?",
+        "expected_route": "graph"
+    },
+    {
+        "query": "Which movie features a comedic journey involving two friends attending a same-sex cruise by mistake?",
+        "expected_route": "vector"
+    },
+    {
+        "query": "What is your favorite movie genre and why?",
+        "expected_route": "no_retrieval"
+    }
+]
