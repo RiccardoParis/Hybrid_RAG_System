@@ -101,13 +101,13 @@ Setup & Installation
 git clone [https://github.com/RiccardoParis/Hybrid_RAG_System.git](https://github.com/RiccardoParis/Hybrid_RAG_System.git)
 cd Hybrid_RAG_System/hybrid_rag_project
 pip install -r requirements.txt
+```
 2. Configure Environment Variables
-Copy .env.example to .env inside hybrid_rag_project/ and fill in your credentials (Groq and/or Amazon Bedrock Mantle endpoint):
-```
 ```Bash
+Copy .env.example to .env inside hybrid_rag_project/ and fill in your credentials (Groq and/or Amazon Bedrock Mantle endpoint):
 cp .env.example .env
-3. Launch Containerized Persistence Stack
 ```
+3. Launch Containerized Persistence Stack
 ```Bash
 docker compose up -d
 ```
